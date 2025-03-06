@@ -1,7 +1,7 @@
 # Welcome to my GitHub Wiki! 
 
 
-> As a novice technical writer, I am taking my first steps in the world of open-source collaboration. 
+> As a technical writer, I am taking my first steps in the world of open-source collaboration. 
 >
 > This repository is my initial attempt to learn, create, and share. 
 >
