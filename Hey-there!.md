@@ -7,4 +7,9 @@
 >
 >Here, you'll find my projects, documentation efforts, and notes from my journey into technical writing. Feedback and suggestions are highly encouraged as I grow in this field.
 
-Contact me at: [GBSantos20@uol.com.br](mailto:GBSantos20@uol.com.br)
+## Who am I?
+> Professional with over 8 years of experience in language teaching and project management. Certified in technical writing and project management, fluent in English, with proven skills in creating clear and detailed content for technical documentation, strategic planning, problem-solving, digital content development, and collaboration in multicultural teams.
+
+## Contact me at:
+* [LinkedIn Profile](https://www.linkedin.com/in/guilhermeborsan/)
+* [GBSantos20@uol.com.br](mailto:GBSantos20@uol.com.br)
